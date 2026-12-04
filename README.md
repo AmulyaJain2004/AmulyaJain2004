@@ -21,7 +21,6 @@ I'm a Machine Learning Engineer and Full-Stack Web Developer passionate about tr
 
 ### 🚀 About Me
 
-
 - 🎓 **Pursuing:** Currently, a Final-year Undergraduate pursuing Bachelor of Technology (B.Tech) in Computer Science Engineering (CSE) at the <a href="https://www.upes.ac.in/" target="_blank">University of Petroleum and Energy Studies (UPES)</a>, Dehradun, Uttarakhand, India.
 - 👨‍💻 **Specialization:** in Artificial Intelligence & Machine Learning (AIML).
 - 🌱 **Currently learning:** Natural Language Processing (NLP) and Voice AI Architectures. 
